@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DE-MART Ambulance Transport</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- Navbar -->
+  <nav class="bg-blue-700 text-white p-4 flex justify-between items-center">
+     <div class="text-lg font-bold leading-none">DE<span class="text-blue-600">MART</span></div>
+    <div class="space-x-6">
+      <a href="#home" class="hover:text-yellow-300">Home</a>
+      <a href="#about" class="hover:text-yellow-300">About</a>
+      <a href="#services" class="hover:text-yellow-300">Services</a>
+      <a href="#transport" class="hover:text-yellow-300">Transport</a>
+      <a href="#register" class="hover:text-yellow-300">Register</a>
+      <a href="#contact" class="hover:text-yellow-300">Contact</a>
+    </div>
+  </nav>
+
+  <!-- Home -->
+  <section id="home" class="bg-cover bg-center h-screen flex items-center justify-center" style="background-image:url('ChatGPT\ Image\ Apr\ 10\,\ 2026\,\ 01_22_06\ AM.png');">
+    <div class="bg-black bg-opacity-50 p-10 rounded-lg text-center text-white">
+      <h2 class="text-4xl font-bold mb-4">Welcome to DE-MART</h2>
+      <p class="text-lg">Your trusted ambulance transport service, linking hospitals and patients for stress-free emergency care.</p>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-16 bg-white">
+    <div class="max-w-5xl mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-6">About DE-MART</h2>
+      <img src="Copilot_20260412_021938.png" alt="Founder" class="mx-auto rounded-full w-60 h-60 mb-6">
+      <p class="text-lg leading-relaxed">
+        DE-MART was created to reduce the stress of emergency transport. Our app connects patients directly with hospitals, ensuring quick response and safe transfer. Each ambulance comes with two trained nurses who provide first aid on the spot before transport.
+      </p>
+    </div>
+  </section>
+
+  <!-- Our Services-->
+        <section id="blog" class="page-section bg-gray-900 flex items-center">
+            <div class="container mx-auto px-12 py-32">
+                <div class="flex justify-between items-end mb-12">
+                    <div>
+                        <h2 class="text-4xl font-bold text-white mb-2 underline decoration-blue-600">Our Services</h2>
+                        <p class="text-gray-400">We operate 24 hours a day, 7 days a week. Our ambulances are equipped with first aid kits and staffed by two nurses to stabilize patients before reaching the hospital. DE-MART ensures safe, reliable, and stress-free transport</p>
+                    </div>
+                     <img src="Copilot_20260501_125718.png" class="h-48 w-full object-cover group-hover:opacity-75">
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- News Item 1 -->
+                    <a href="Copilot_20260501_132027 (1).png" target="_blank" class="group bg-gray-800 rounded-2xl overflow-hidden hover:-translate-y-2 transition duration-300 border-t-4 border-blue-600">
+                        <img src="Copilot_20260501_132027 (1).png" class="h-48 w-full object-cover group-hover:opacity-75">
+                        <div class="p-8">
+                            <span class="text-blue-400 text-xs font-bold uppercase tracking-widest">24/7 Availability</span>
+                            <h4 class="text-xl font-bold text-white mt-4 mb-4 leading-snug">Always ready to respond, day or night.</h4>
+                        
+                        </div>
+                    </a>
+
+                    <!-- News Item 2 -->
+                    <a href="Copilot_20260501_131504.png" target="_blank" class="group bg-gray-800 rounded-2xl overflow-hidden hover:-translate-y-2 transition duration-300 border-t-4 border-blue-600">
+                        <img src="Copilot_20260501_131504.png" class="h-48 w-full object-cover group-hover:opacity-75">
+                        <div class="p-8">
+                            <span class="text-blue-400 text-xs font-bold uppercase tracking-widest">On-Spot First Aid</span>
+                            <h4 class="text-xl font-bold text-white mt-4 mb-4 leading-snug">Two nurses provide immediate care before transport.</h4>
+                          
+                        </div>
+                    </a>
+
+                    <!-- News Item 3 -->
+                    <a href="Copilot_20260501_231658.png" target="_blank" class="group bg-gray-800 rounded-2xl overflow-hidden hover:-translate-y-2 transition duration-300 border-t-4 border-blue-600">
+                        <img src="Copilot_20260501_231658.png" class="h-48 w-full object-cover group-hover:opacity-75">
+                        <div class="p-8">
+                            <span class="text-blue-400 text-xs font-bold uppercase tracking-widest">Hospital Link</span>
+                            <h4 class="text-xl font-bold text-white mt-4 mb-4 leading-snug">Direct connection with nearby hospitals for faster admission.</h4>
+                          
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+  <!-- Transport Order -->
+  <section id="transport" class="py-16 bg-white">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-3xl font-bold mb-6 text-center">Book Transport</h2>
+      <form class="space-y-6">
+        <div>
+          <label class="block font-semibold">Current Location</label>
+          <input type="text" placeholder="Enter your location" class="w-full border rounded p-3">
+        </div>
+        <div>
+          <label class="block font-semibold">Destination Hospital</label>
+          <input type="text" placeholder="Enter hospital name" class="w-full border rounded p-3">
+        </div>
+        <button class="bg-blue-700 text-white px-6 py-3 rounded hover:bg-blue-800">Order Ambulance</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Register -->
+  <section id="register" class="py-16 bg-gray-100">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-3xl font-bold mb-6 text-center">Register</h2>
+      <form class="space-y-6">
+        <div>
+          <label class="block font-semibold">Full Name</label>
+          <input type="text" class="w-full border rounded p-3">
+        </div>
+        <div>
+          <label class="block font-semibold">Email Address</label>
+          <input type="email" class="w-full border rounded p-3">
+        </div>
+        <div>
+          <label class="block font-semibold">Phone Number</label>
+          <input type="tel" class="w-full border rounded p-3">
+        </div>
+        <button class="bg-green-600 text-white px-6 py-3 rounded hover:bg-green-700">Register</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-16 bg-white">
+    <div class="max-w-5xl mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-6">Contact Us</h2>
+      <p class="mb-6">If you have any issues with our transport service, reach out to us below.</p>
+      <form class="space-y-6 max-w-xl mx-auto">
+        <div>
+          <label class="block font-semibold">Your Message</label>
+          <textarea class="w-full border rounded p-3" rows="5"></textarea>
+          <p class="text-sm text-gray-500">We will get back to you as soon as possible.</p>
+        </div>
+        <button class="bg-blue-700 text-white px-6 py-3 rounded hover:bg-blue-800">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-blue-700 text-white text-center p-6">
+    <p>&copy; 2026 DE-MART Ambulance Transport. All rights reserved.</p>
+    <p class="text-sm text-gray-300">Designed with ❤️ for better healthcare access.</p>
+    <p class="text-sm text-gray-300">Contact: info@demartambulance.com | Phone: +123 53 992 6575 </p>
+  </footer>
+
+</body>
+</html>
